@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    // WebHID stub for Firefox/Zen Browser
+    if (!navigator.hid) {
+      const target = new EventTarget();
+      navigator.hid = Object.assign(target, {
+        getDevices: async () => [],
+        requestDevice: async () => [],
+      });
+    }
+    if (sessionStorage.getItem("__demo_mode") === null) {
+      sessionStorage.setItem("__demo_mode", "1");
+    }
+  </script>
+
+  <meta charset="UTF-8" />
+  <link href="./icons/icon.png" rel="icon" type="image/png" />
+  <link href="./icons/icon.ico" rel="alternate icon" type="image/x-icon" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>SCYROX HUB</title>
+  <style>
+    /* Clean up top-right header: keep ONLY theme, language, settings */
+    .hub-client-download,
+    .demo-capsule,
+    #layout-header-game-switch,
+    #layout-header-user,
+    #layout-header .el-button,
+    #layout-header .split-line,
+    #layout-header-min,
+    #layout-header-max,
+    #layout-header-close {
+      display: none !important;
+    }
+  </style>
+  <script>
+    // Ensure demo mode flag is active by default
+    try {
+      sessionStorage.setItem("__demo_mode", "1");
+    } catch(e) {}
+  </script>
+  <script src="./gif.js"></script>
+  <script src="./gifToCanvas.js"></script>
+  <script src="./seedrandom.min.js"></script>
+  <script type="module" crossorigin src="./static/index-DCqGa4MS.js?v=scyrox14"></script>
+  <link rel="stylesheet" crossorigin href="./static/index-BNq2KNLz.css?v=scyrox14">
+</head>
+<body class="ani-undefined">
+  <div id="app"></div>
+</body>
+</html>

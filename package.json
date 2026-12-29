@@ -1,0 +1,19 @@
+{
+  "name": "atk-hub-clone",
+  "version": "3.2.21",
+  "description": "1:1 full-fidelity standalone clone of ATK HUB (hub.atk.pro)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "atk-hub",
+    "webhid",
+    "gaming-mouse",
+    "gaming-keyboard",
+    "rapid-trigger",
+    "dpi-config"
+  ],
+  "author": "",
+  "license": "ISC"
+}
